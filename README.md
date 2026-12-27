@@ -17,6 +17,8 @@ You can:
 - move a session to another computer and carry on there
 - do all of this from your phone
 
+Installed on one computer, Deck shows that computer. To get all of them on one page, and on your phone, you [add a hub](#add-a-hub).
+
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/phone-list-dark.webp"><img src="docs/img/phone-list-light.webp" width="32%" alt="The list of sessions on a phone"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/phone-ask-dark.webp"><img src="docs/img/phone-ask-light.webp" width="32%" alt="A permission prompt on a phone, with buttons for each answer"></picture>
@@ -33,7 +35,7 @@ You can:
 
 ## Install
 
-The easy way is to paste this into Claude Code:
+Deck goes on every computer where you use Claude Code. Start with one. The easy way is to paste this into Claude Code there:
 
 ```
 Install the deck from github.com/James9074/deck
@@ -50,11 +52,17 @@ When it's done it prints how to start Deck: one command on a Mac, two on Linux. 
 
 Windows works through WSL. The setup script for it expects you to have a hub, see [docs/updates.md](docs/updates.md#on-windows).
 
-## More than one computer
+If you only use one computer, and don't need Deck on your phone, you're done.
 
-Run a hub: a small Docker container that all your computers can reach. It has no sessions of its own, it just gives you one address for everything. In the hub, press `+` and it shows you a command to run on each computer. You also need one to move a session between computers.
+## Add a hub
 
-This is also how you get Deck on your phone. The steps are in [docs/hub.md](docs/hub.md).
+On its own, Deck only knows the computer it's installed on, and that's where you open it. A hub gives you one page with all your computers on it, at an address that also works on your phone. So when a session on your desktop gets stuck, you can answer it from the couch. You can also move a session from one computer to another.
+
+1. **Install Deck on each computer**, as above. The hub has no sessions of its own, it only shows what those computers have.
+2. **Run the hub.** It's a small Docker container. Put it on something that's always on, like a home server or a small rented one.
+3. **Add your computers.** Open the hub, press `+`, and run the command it shows you on each of them.
+
+If the hub goes down, your sessions carry on, and Deck still works on each computer. The full steps are in [docs/hub.md](docs/hub.md).
 
 ## How it works
 
