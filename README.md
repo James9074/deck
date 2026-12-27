@@ -41,6 +41,8 @@ Deck goes on every computer where you use Claude Code. Start with one. The easy 
 Install the deck from github.com/James9074/deck
 ```
 
+It asks what you want to use Deck for, explains the choices, and sets it up. (Claude: the questions are in [docs/setup.md](docs/setup.md). Please ask them before you install anything.)
+
 To do it yourself, you need a Mac or Linux computer with Node 22.12 or newer, git, and Claude Code, signed in. Linux also needs `python3`, `make` and `g++`.
 
 ```
