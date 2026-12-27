@@ -12,12 +12,13 @@ This changes nothing, so just do it:
 - `git` and `claude`. On Linux also `python3`, `make` and `g++`
 - whether Deck is here already: `node ~/.local/share/deck/launcher.mjs status`
 
-If something is missing, say so together with the questions, and offer to install it.
+Only mention what matters for a choice or is in the way: something missing (offer to install it), Deck already running, or no systemd or launchd, as in a container. There Deck runs too, but doesn't come back by
+itself after a restart. Leave out what is fine.
 
 ## 2. Ask
 
 Say what Deck is in a sentence or two: a web page that lists their Claude Code sessions, shows which ones are waiting for them, and lets them answer from there. Then ask these two together, with your question
-tool if you have one.
+tool if you have one. Keep it light: one short line for each choice, in your own words, and no more than fits on a screen.
 
 **Where do you want to use Deck?**
 
@@ -34,7 +35,7 @@ tool if you have one.
 | By itself | It checks GitHub once a minute, then builds and runs what is new. Least work, but it means trusting whoever can push to that repository to run code on this computer. |
 | Only when I say so | It stays on this version until they update it by hand. |
 
-If they want several computers or a phone, ask **where the hub can run**:
+Only when they have picked several computers or a phone, ask **where the hub can run**:
 
 | Choice | What to say about it |
 |---|---|
@@ -51,6 +52,8 @@ whoever gets into the hub has a shell on every computer that joined it.
 git clone https://github.com/James9074/deck.git && cd deck
 node scripts/launcher.mjs install
 ```
+
+The clone is only needed for this. Put it in a temporary folder and delete it afterwards.
 
 If they chose "Only when I say so", do this before it starts for the first time:
 
