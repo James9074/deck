@@ -1,0 +1,10 @@
+# Only what the Dockerfile copies. Everything else stays here: .git, dist, node_modules, whatever lies around.
+*
+!package.json
+!package-lock.json
+!tsconfig.json
+!vite.config.ts
+!client
+!server
+!shared
+!scripts

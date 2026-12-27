@@ -1,0 +1,92 @@
+{
+ "state": "working",
+ "detail": "building the print version; coast survey running",
+ "tempo": "active",
+ "inFlight": {
+  "tasks": 2,
+  "queued": 1,
+  "kinds": [
+   "local_workflow",
+   "local_agent"
+  ],
+  "drainableMonitors": 0
+ },
+ "tokens": 31000,
+ "output": null,
+ "children": null,
+ "linkScanOffset": 0,
+ "linkScanPath": "/home/ada/.claude/projects/-home-ada-tidepool/5e11ab1e-0000-4000-8000-00000000000a.jsonl",
+ "template": "bg",
+ "respawnFlags": [
+  "--permission-mode",
+  "auto"
+ ],
+ "intent": "fixture",
+ "name": "Tide charts",
+ "nameSource": "user",
+ "sessionId": "5e11ab1e-0000-4000-8000-00000000000a",
+ "resumeSessionId": "5e11ab1e-0000-4000-8000-00000000000a",
+ "daemonShort": "5e11ab1e",
+ "cliVersion": "2.1.330",
+ "cwd": "/home/ada/tidepool",
+ "createdAt": "2026-11-20T14:00:00.000Z",
+ "updatedAt": "2026-11-20T14:18:11.000Z",
+ "backend": "daemon",
+ "fan": [
+  {
+   "id": "a0000000000011fe3",
+   "kind": "workflow",
+   "label": "map:south (retry 1)",
+   "startedAt": 1795184190300,
+   "group": "Survey"
+  },
+  {
+   "id": "a0000000000011fe1",
+   "kind": "workflow",
+   "label": "map:north",
+   "startedAt": 1795183981300,
+   "doneAt": 1795183994300,
+   "group": "Survey"
+  },
+  {
+   "id": "a0000000000011fe4",
+   "kind": "workflow",
+   "label": "draw:chart",
+   "startedAt": 1795184220300,
+   "group": "Draw"
+  },
+  {
+   "id": "a0000000000011fe5",
+   "kind": "workflow",
+   "label": "draw:legend",
+   "startedAt": 1795184225300,
+   "group": "Draw"
+  },
+  {
+   "id": "a000000000000fa04",
+   "kind": "agent",
+   "label": "Draw the buoy icon",
+   "startedAt": 1795183445600
+  },
+  {
+   "id": "a000000000000fa05",
+   "kind": "agent",
+   "label": "Check the licenses",
+   "startedAt": 1795183445600,
+   "doneAt": 1795183452600,
+   "failed": true
+  },
+  {
+   "id": "todo:1",
+   "kind": "todo",
+   "label": "Draw the coastline",
+   "startedAt": 0
+  },
+  {
+   "id": "todo:2",
+   "kind": "todo",
+   "label": "Place the stations"
+  }
+ ],
+ "originCwd": "/home/ada/tidepool"
+}

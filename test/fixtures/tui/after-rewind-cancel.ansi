@@ -1,0 +1,40 @@
+[?1049h[H
+[38;2;153;153;153m⏺[0m Declined to answer Claude's questions:
+[38;2;153;153;153m  ⎿  · Which toppings? (Olives / Basil / Corn)
+[0m [1C   [38;2;153;153;153m· Which size? (Small / Large)
+
+[48;2;55;55;55m❯ [38;2;255;255;255mUse Bash to run exactly: sleep 8; echo slept[39m                                                                          
+[0m [1C   
+  [38;2;153;153;153mRan [1m1[22m shell command 
+
+[48;2;55;55;55m❯ [38;2;255;255;255mAnd then say bye.[39m                                                                                                     
+[0m  
+[38;2;255;255;255m⏺[0m The sleep finished and[1Cprinted[1C[38;2;177;185;249mslept[0m.
+
+ [1CBye!
+
+[38;2;153;153;153m✻[1CCrunched for 10s · done 2:17 PM
+[0m 
+[38;2;153;153;153;48;2;55;55;55m❯ [38;2;255;255;255mWrite a 900 word story about a lighthouse.[39m                                                                            
+[0m
+[38;2;255;255;255m⏺[1C[39;1mThe Keeper of Pellow Light
+
+[0m [1CThe lighthouse at[1CPellow[1CPoint[1Chad[1Cbeen[1Cautomated[1Cfor[1Cnineteen[1Cyears,[1Cbut[1CAda[1CQuill[1Cstill[1Cclimbed[1Cits[1Chundred[1Cand[1Cfour
+[2Ciron[1Csteps[1Cevery[1Cevening,[1Ca[1Ctin[1Clantern[1Cin[1Cone[1Chand[1Cand[1Ca[1Crag[1Cfor[1Cthe[1Cbrass[1Cin[1Cthe[1Cother.
+
+ [1CNobody had asked her[1Cto.[1CThe[1CNorthern[1CLights[1CAuthority[1Chad[1Csent[1Ca[1Cletter[1Cwhen[1Cthe[1Clamp[1Cwas[1Cconverted,[1Ca[1Cglossy[1Cthing
+[2Cwith[1Ca[1Cphotograph[1Cof[1Ca[1Csolar[1Cpanel[1Con[1Cthe[1Cgallery[1Crail.[1CIt[1Cpromised[1Cthat[1Cthe[1Clight[1Cwould[1Crun[1Citself,[1Cthat[1Csensors
+[2Cwould watch the sky and timers would wake the lamp[1Cat[1Cdusk,[1Cand[1Cthat[1Cno[1Chuman[1Chands[1Cwould[1Cbe[1Cneeded[1Cagain.[1CAda[1Chad
+[2Cread the letter twice,[1Cfolded[1Cit[1Cinto[1Cquarters,[1Cand[1Ctucked[1Cit[1Cinto[1Cthe[1Cdrawer[1Cwhere[1Cshe[1Ckept[1Cher[1Chusband's[1Creading
+[2Cglasses[1Cand[1Ca[1Cbrass[1Ccompass[1Cthat[1Cno[1Clonger[1Cpointed[1Ctrue.
+
+ [1CHer husband, Owen, had[1Cbeen[1Cthe[1Clast[1Chuman[1Ckeeper.[1CHe[1Chad[1Cdied[1Cin[1Cthe[1Cwinter[1Cof[1Cthe[1Cgreat[1Cstorm,[1Cwhen[1Cthe[1Csea[1Ccame
+[2Cover[1Cthe[1Cseawall[1Cand[1Ctook
+[38;2;153;153;153m  ⎿  Interrupted · What should Claude do instead?
+
+[38;2;136;136;136m─────────────────────────────────────────────────────────────────────────────────────────────────────── cockpit-probe2 ─
+[0m❯ 
+[38;2;136;136;136m────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+[39;2m  custom status line | Haiku 5.5 |
+
+[0m  [38;2;153;153;153m⏸ manual mode on[4A[16D[0m[?2004h[?1004h[?1003h

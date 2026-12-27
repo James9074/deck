@@ -1,0 +1,47 @@
+/* Conversation first: cool paper, long-form serif for what Claude says, everything else quiet. */
+@font-face { font-family: 'Literata'; font-style: normal; font-weight: 400 700; font-display: swap; src: url('/fonts/literata-normal-400-700.woff2') format('woff2'); }
+@font-face { font-family: 'Literata'; font-style: italic; font-weight: 400 600; font-display: swap; src: url('/fonts/literata-italic-400-600.woff2') format('woff2'); }
+@font-face { font-family: 'Hanken Grotesk'; font-style: normal; font-weight: 400 700; font-display: swap; src: url('/fonts/hanken-normal-400-700.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 400 700; font-display: swap; src: url('/fonts/jbmono-normal-400-700.woff2') format('woff2'); }
+/* What programs draw with in a terminal and phones have no glyph for. Cut out of Noto Sans Symbols 2, Noto Sans Symbols and Noto Sans Math (SIL Open Font License 1.1). */
+@font-face { font-family: 'Deck Symbols'; font-style: normal; font-weight: 400 700; font-display: swap; size-adjust: 80%; src: url('/fonts/symbols-1.woff2') format('woff2'); unicode-range: U+21AF, U+21E6-21EA, U+2299, U+2318, U+2325-2326, U+232B, U+23CE-23CF, U+23E9-23EA, U+23ED-23EE, U+23F1-23FC, U+2423, U+25A0-25A1, U+25AA-25AB, U+25B2-25B3, U+25B6-25B9, U+25BC-25BD, U+25C0-25C1, U+25C6-25CC, U+25CE-25D3, U+25EF, U+25FB-25FC, U+2600-2602, U+2605-2606, U+2609, U+260E, U+2610-2612, U+2630, U+26A0-26A1, U+26AA-26AB, U+26D4, U+2702, U+270E-270F, U+2713-2718, U+271A-271B, U+2722, U+2726-2727, U+2731-273E, U+274B, U+275A, U+276E-276F, U+2794, U+279C, U+27A4, U+2801-2802, U+2804, U+2807-2808, U+280B, U+280F-2810, U+2819, U+2820, U+2826-2827, U+2834, U+2838-2839, U+283C, U+2840, U+287F-2880, U+28BF, U+28DF, U+28EF, U+28F7, U+28FB, U+28FD-28FE, U+2B06-2B07, U+2B21-2B22, U+2B24, U+2B58; }
+@font-face { font-family: 'Deck Symbols'; font-style: normal; font-weight: 400 700; font-display: swap; size-adjust: 80%; src: url('/fonts/symbols-2.woff2') format('woff2'); unicode-range: U+2303, U+238B, U+23AF, U+23BF, U+263A, U+263D-263E, U+266A-266B, U+2690-2691, U+2699; }
+@font-face { font-family: 'Deck Symbols'; font-style: normal; font-weight: 400 700; font-display: swap; size-adjust: 80%; src: url('/fonts/symbols-3.woff2') format('woff2'); unicode-range: U+21A9-21AA, U+21B2-21B3, U+21BA-21BB, U+21E1, U+21E3-21E5, U+220E, U+2234, U+27F2-27F3, U+27F5-27F6, U+2936-2937, U+29C9, U+29D6-29D7; }
+/* The icons of prompts (powerlevel10k, Starship and the like), fitted to a cell of JetBrains Mono. Cut out of JetBrains Mono Nerd Font Mono 3.4.0 with
+   scripts/icon-font.py (SIL Open Font License 1.1; the icon sets have their own: https://github.com/ryanoasis/nerd-fonts/blob/v3.4.0/license-audit.md). */
+@font-face { font-family: 'Deck Icons'; font-style: normal; font-weight: 400 700; font-display: swap; src: url('/fonts/icons-1.woff2') format('woff2'); unicode-range: U+23FB-23FE, U+2B58, U+E000-E00A, U+E0A0-E0A3, U+E0B0-E0C8, U+E0CA, U+E0CC-E0D2, U+E0D4, U+E0D6-E0D7; }
+@font-face { font-family: 'Deck Icons'; font-style: normal; font-weight: 400 700; font-display: swap; src: url('/fonts/icons-2.woff2') format('woff2'); unicode-range: U+ED00-EFCE, U+F000-F381, U+F400-F533; }
+@font-face { font-family: 'Deck Icons'; font-style: normal; font-weight: 400 700; font-display: swap; src: url('/fonts/icons-3.woff2') format('woff2'); unicode-range: U+E200-E2A9, U+E300-E3E3, U+E5FA-E6B7, U+E700-E8EF, U+EA60-EA88, U+EA8A-EA8C, U+EA8F-EAC7, U+EAC9, U+EACC-EB09, U+EB0B-EB4E, U+EB50-EC1E; }
+@font-face { font-family: 'Deck Icons'; font-style: normal; font-weight: 400 700; font-display: swap; src: url('/fonts/icons-4.woff2') format('woff2'); unicode-range: U+F0001-F0D7F; }
+@font-face { font-family: 'Deck Icons'; font-style: normal; font-weight: 400 700; font-display: swap; src: url('/fonts/icons-5.woff2') format('woff2'); unicode-range: U+F0D80-F1AF0; }
+
+:root {
+  --u: 1; --k-type: 1; --k-chat: 1; --k-code: 1; --field: 0px; /* sizes: scripts/scale-css.ts multiplies by these, lib/prefs.ts sets them */
+  --bg: #e8eeec; --panel: #f2f6f5; --pane: #fdfefd; --raise: #ffffff; --ink: #16211f; --soft: #465652; --mute: #596864; --line: #d3dcd9; --hair: #e4ebe9;
+  --accent: #0f6457; --on-accent: #ffffff; --tint: #e1eeea; --press: #d6e6e1; --found: #fbe3a3;
+  --need: #8f5400; --need-bg: #fdf2dd; --need-line: #e9ca90; --work: #1d5c9f; --ok: #2a7449; --bad: #ad372c; --bad-bg: #fbebe8;
+  --shell: #1d5c9f; --shell-bg: #e9f1fa; --shell-line: #a9c6e4;
+  --add-bg: #e4f3e8; --add: #1f6a3c; --del-bg: #fbe9e7; --del: #a5352a; --code: #f1f5f4;
+  /* always dark: terminals and the image viewer */
+  --term-bg: #101716; --term-ink: #dfe8e6; --term-raise: #2a3735; --term-line: #3d4d49; --term-mute: #4a5a56; --view-bg: #0b1211f2; --view-bar: #0b1211; --view-raise: #1e2a27; --view-ink: #eef4f2; --view-soft: #c3d1cd; --view-mute: #a9bab5; --dark-accent: #63c6b2;
+  --shadow: 0 1px 2px #16211f0f, 0 8px 28px #16211f14; --shadow-lg: 0 2px 6px #16211f14, 0 24px 64px #16211f2e;
+  --scrim: #0d161459;
+  --read: 'Literata', Georgia, serif; --ui: 'Hanken Grotesk', system-ui, sans-serif; --mono: 'JetBrains Mono', ui-monospace, Menlo, 'Deck Symbols', 'Deck Icons', monospace;
+  --r-s: 6px; --r-m: 9px; --r-l: 12px; --r-xl: 16px;
+  --safe-t: env(safe-area-inset-top, 0px); --safe-b: max(env(safe-area-inset-bottom, 0px), var(--safe-b-kept, 0px)); /* kept: lib/viewport.ts */ --safe-l: env(safe-area-inset-left, 0px); --safe-r: env(safe-area-inset-right, 0px);
+  --top: 48px; --kb: 0px; /* what a keyboard covers of the page: lib/viewport.ts */
+  color-scheme: light;
+}
+:root[data-theme='dark'] {
+  --bg: #0f1615; --panel: #141d1b; --pane: #182220; --raise: #1e2a27; --ink: #e6eeec; --soft: #b0c0bb; --mute: #9aaaa5; --line: #2c3a36; --hair: #24302d;
+  --accent: #63c6b2; --on-accent: #06231d; --tint: #1d322d; --press: #25403a; --found: #5b4a14;
+  --need: #f0b95a; --need-bg: #30270f; --need-line: #6b5420; --work: #79b4ef; --ok: #74cb95; --bad: #f08b7e; --bad-bg: #371d1a;
+  --shell: #79b4ef; --shell-bg: #16263a; --shell-line: #31527a;
+  --add-bg: #17301f; --add: #8fd9a8; --del-bg: #371f1c; --del: #f0a79d; --code: #131b1a;
+  --shadow: 0 1px 2px #0006, 0 10px 34px #0008; --shadow-lg: 0 2px 6px #0007, 0 24px 70px #000b;
+  --scrim: #0009;
+  color-scheme: dark;
+}
+:root[data-face='hanken'] { --read: 'Hanken Grotesk', system-ui, sans-serif; }
+:root[data-face='system'] { --read: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+@media (pointer: coarse), (max-width: 719px) { :root { --field: 16px; } } /* scaled, but never below: prefs.ts keeps --u at 1 or more where this counts */

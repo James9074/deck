@@ -1,0 +1,90 @@
+{
+ "idle-empty": {
+  "cols": 120,
+  "rows": 40
+ },
+ "typed-one-line": {
+  "cols": 120,
+  "rows": 40
+ },
+ "typed-three-lines": {
+  "cols": 120,
+  "rows": 40
+ },
+ "typed-taller-than-screen": {
+  "cols": 120,
+  "rows": 40
+ },
+ "cleared-after-tall": {
+  "cols": 120,
+  "rows": 40
+ },
+ "image-token": {
+  "cols": 120,
+  "rows": 40
+ },
+ "pasted-token": {
+  "cols": 120,
+  "rows": 40
+ },
+ "shell-empty": {
+  "cols": 120,
+  "rows": 40
+ },
+ "shell-typed": {
+  "cols": 120,
+  "rows": 40
+ },
+ "slash-menu": {
+  "cols": 120,
+  "rows": 40
+ },
+ "at-menu": {
+  "cols": 120,
+  "rows": 40
+ },
+ "stashed": {
+  "cols": 120,
+  "rows": 40
+ },
+ "stash-restored": {
+  "cols": 120,
+  "rows": 40
+ },
+ "permission-bash": {
+  "cols": 120,
+  "rows": 40
+ },
+ "permission-write": {
+  "cols": 120,
+  "rows": 40
+ },
+ "question-single": {
+  "cols": 120,
+  "rows": 40
+ },
+ "question-multi": {
+  "cols": 120,
+  "rows": 40
+ },
+ "busy": {
+  "cols": 120,
+  "rows": 40
+ },
+ "queued": {
+  "cols": 120,
+  "rows": 40
+ },
+ "after-interrupt": {
+  "cols": 120,
+  "rows": 40
+ },
+ "rewind-menu": {
+  "cols": 120,
+  "rows": 40
+ },
+ "after-rewind-cancel": {
+  "cols": 120,
+  "rows": 40
+ }
+}

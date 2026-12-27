@@ -1,0 +1,1 @@
+{"agentType":"workflow-subagent","isBuiltIn":true,"description":"draw:legend","workflowPhase":"Draw","spawnDepth":1,"requestShape":"foreground","requestNonInteractive":false,"model":"claude-opus-5-5","pickedEffortModel":"claude-opus-5-5","inWorkflowRun":true}

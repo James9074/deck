@@ -1,0 +1,11 @@
+/* the model of a machine */
+.cabove:empty { display: none; }
+.lo .pop-why, .lo .pop-bad { display: flex; align-items: center; gap: 8px; }
+.lo .pop-why .si { width: 12px; height: 12px; flex: none; }
+.lo-act { margin: 0 10px 10px; }
+.lo-all { padding: 6px 10px 4px; font-size: 12.5px; line-height: 1.4; color: var(--mute); }
+.host-s .lo { display: grid; justify-items: start; gap: 2px; max-width: 460px; }
+.host-s .lo .pop-why, .host-s .lo .pop-bad, .host-s .lo-all { padding-left: 0; padding-right: 0; max-width: none; }
+.host-s .lo-act { margin-left: 0; }
+.host-s .lo .pop-r { padding-left: 0; border-bottom: 1px solid var(--hair); border-radius: 0; }
+.lo-do { display: flex; } .lo-do:empty { display: none; }

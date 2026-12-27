@@ -1,0 +1,50 @@
+{
+ "state": "working",
+ "detail": "asking which color the water should be",
+ "tempo": "blocked",
+ "inFlight": {
+  "tasks": 0,
+  "queued": 0,
+  "kinds": [],
+  "drainableMonitors": 0
+ },
+ "tokens": 31000,
+ "output": null,
+ "children": null,
+ "linkScanOffset": 0,
+ "linkScanPath": "/home/ada/.claude/projects/-home-ada-harbor/d1ce0000-0000-4000-8000-00000000000d.jsonl",
+ "template": "bg",
+ "respawnFlags": [
+  "--permission-mode",
+  "auto"
+ ],
+ "intent": "fixture",
+ "name": "harbor-color",
+ "nameSource": "user",
+ "sessionId": "d1ce0000-0000-4000-8000-00000000000d",
+ "resumeSessionId": "d1ce0000-0000-4000-8000-00000000000d",
+ "daemonShort": "d1ce0000",
+ "cliVersion": "2.1.330",
+ "cwd": "/home/ada/harbor",
+ "createdAt": "2026-11-20T14:00:00.000Z",
+ "updatedAt": "2026-11-20T14:18:11.000Z",
+ "backend": "daemon",
+ "needs": "Which color should the water be?",
+ "block": {
+  "questions": [
+   {
+    "question": "Which color should the water be?",
+    "options": [
+     {
+      "label": "Teal",
+      "description": "Matches the site"
+     },
+     {
+      "label": "Navy",
+      "description": "Better contrast"
+     }
+    ]
+   }
+  ]
+ }
+}

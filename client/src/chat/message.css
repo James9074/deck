@@ -1,0 +1,16 @@
+/* a message from another session or an agent */
+.cx-cr-event:has(> .cx-msg) + .cx-cr-event:has(> .cx-msg) { margin-top: 0; }
+.cx-msg-i { flex: none; width: 14px; height: 14px; color: var(--mute); pointer-events: none; }
+.cx-msg-who { display: flex; align-items: baseline; gap: 0.3em; flex: 0 1 auto; min-width: 0; max-width: 58%; white-space: nowrap; color: var(--soft); }
+.cx-msg-l, .cx-msg-s { flex: none; }
+.cx-msg-s { display: none; }
+.cx-msg-n { position: relative; z-index: 1; min-width: 0; font-weight: 600; color: var(--ink); }
+button.cx-msg-n:hover:where([data-mouse] *) { text-decoration: underline; text-underline-offset: 3px; }
+.cx-msg .cx-line-main { flex: 1 1 0; }
+@container pane (max-width: 33.58em) { .cx-msg-l { display: none; } .cx-msg-s { display: inline; } }
+@media (pointer: coarse) { .cx-msg-n { padding: 12px 0; margin: -12px 0; } .cx-cr-event:has(> .cx-msg) + .cx-cr-event:has(> .cx-msg) { margin-top: 12px; } }
+
+/* a picture named in the text */
+.cx-img { position: relative; cursor: pointer; }
+.cx-img:hover:where([data-mouse] *) { text-decoration: underline; text-underline-offset: 3px; }
+@media (pointer: coarse) { .cx-img::after { content: ''; position: absolute; inset: -11px -2px; } }

@@ -1,0 +1,39 @@
+[?1049h[H[38;2;153;153;153;48;2;55;55;55m❯ [38;2;255;255;255mAnd then say bye.[39m                                                                                                     
+[0m
+[38;2;255;255;255m⏺[1C[0mBye!
+
+[38;2;153;153;153;48;2;55;55;55m❯ [38;2;255;255;255mReply with just: ok[39m                                                                                                   
+[0m
+[38;2;255;255;255m⏺[1C[0mok
+
+[38;2;153;153;153m✻[0m [38;2;153;153;153mCooked for 2s · done 2:16 PM
+
+[48;2;55;55;55m❯ [38;2;255;255;255mtall row 0[39m                                                                                                            
+  [38;2;255;255;255mtall row 1[39m                                                                                                            
+  [38;2;255;255;255mtall row 2[39m                                                                                                            
+  [38;2;255;255;255mtall row 3[39m                                                                                                            
+  [38;2;255;255;255mtall row 4[39m                                                                                                            
+  [38;2;255;255;255mtall row 5[39m                                                                                                            
+  [38;2;255;255;255mtall row 6[39m                                                                                                            
+  [38;2;255;255;255mtall row 7[39m                                                                                                            
+  [38;2;255;255;255mtall row 8[39m                                                                                                            
+  [38;2;255;255;255mUse the Bash tool to run exactly: touch /Users/person/dev/cockpit-probe-x[39m                                              [0m
+
+[38;2;153;153;153m [0m Running [1m1[0m shell command…
+[38;2;153;153;153m  ⎿  $ touch /Users/person/dev/cockpit-probe-x
+
+[38;2;177;185;249m────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+[0m [38;2;177;185;249;1mBash command
+[0m [1mTip: auto mode handles these prompts for you — choose "switch to auto mode" below
+[0m [38;2;153;153;153mCreate empty file cockpit-probe-x in dev directory
+[38;2;80;80;80m╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
+[0m touch /Users/person/dev/cockpit-probe-x
+[38;2;80;80;80m╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
+[0m Do you want to[1Cproceed?
+ [38;2;177;185;249m❯[0m [38;2;153;153;153m1. [38;2;177;185;249mYes[0m   
+   [38;2;153;153;153m2. [0mYes, and always allow access to [1m/Users/person/dev[0m from this project
+  [1C[38;2;153;153;153m3. [0mYes,[1Cand[1Cswitch[1Cto[1Cauto[1Cmode[38;2;153;153;153m · auto mode handles these prompts for you
+[0m   [38;2;153;153;153m4. [0mNo
+
+[1C[38;2;153;153;153mEsc to cancel · Tab to amend
+[38;2;136;136;136m─────────────────────────────────────────────────────────────────────────────────────────────────────── cockpit-probe2 ─[6A[120D[0m[?2004h[?1004h[?1003h

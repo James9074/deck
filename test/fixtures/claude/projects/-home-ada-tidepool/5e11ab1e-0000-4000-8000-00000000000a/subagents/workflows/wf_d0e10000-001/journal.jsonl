@@ -1,0 +1,8 @@
+{"type":"launched"}
+{"type":"started","key":"v2:696d706c3a706965720000000000000000000000000000000000000000000000","agentId":"a0000000000d0e001","label":"impl:pier","phase":"Build"}
+{"type":"started","key":"v2:696d706c3a62756f790000000000000000000000000000000000000000000000","agentId":"a0000000000d0e003","label":"impl:buoy","phase":"Build"}
+{"type":"failed","key":"v2:696d706c3a62756f790000000000000000000000000000000000000000000000","agentId":"a0000000000d0e003"}
+{"type":"started","key":"v2:696d706c3a706965720000000000000000000000000000000000000000000000","agentId":"a0000000000d0e002","label":"impl:pier","phase":"Build"}
+{"type":"result","key":"v2:696d706c3a706965720000000000000000000000000000000000000000000000","agentId":"a0000000000d0e002","result":{"layer":"pier","ok":true},"remoteControlDeviceReport":false,"toolsUsed":["Bash","Edit","Read"],"sessionId":"5e11ab1e-0000-4000-8000-00000000000a"}
+{"type":"started","key":"v2:7265766965773a70696572000000000000000000000000000000000000000000","agentId":"a0000000000d0e004","label":"review:pier","phase":"Review"}
+{"type":"result","key":"v2:7265766965773a70696572000000000000000000000000000000000000000000","agentId":"a0000000000d0e004","result":{"ok":true,"issues":[]},"remoteControlDeviceReport":false,"toolsUsed":["Read"],"sessionId":"5e11ab1e-0000-4000-8000-00000000000a"}

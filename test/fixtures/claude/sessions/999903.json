@@ -1,0 +1,19 @@
+{
+ "pid": 999903,
+ "sessionId": "d1ce0000-0000-4000-8000-00000000000d",
+ "cwd": "/home/ada/harbor",
+ "startedAt": 1795182491800,
+ "procStart": "Fri Nov 20 14:00:00 2026",
+ "version": "2.1.330",
+ "peerProtocol": 1,
+ "kind": "bg",
+ "entrypoint": "cli",
+ "name": "harbor-color",
+ "nameSource": "user",
+ "nameSince": 1795182491800,
+ "status": "waiting",
+ "updatedAt": 1795184291800,
+ "statusUpdatedAt": 1795184291800,
+ "jobId": "d1ce0000",
+ "waitingFor": "input needed"
+}

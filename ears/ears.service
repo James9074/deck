@@ -1,0 +1,23 @@
+[Unit]
+Description=Speech to text for the deck
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+ExecStart=/opt/ears/v/bin/python /opt/ears/server.py
+Environment=EARS_DIR=/opt/ears HF_HUB_OFFLINE=1 OMP_WAIT_POLICY=PASSIVE MALLOC_ARENA_MAX=2
+DynamicUser=yes
+Restart=always
+RestartSec=3
+MemoryMax=2800M
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+# It is only reached from this machine: by a hub here, or a proxy with a certificate. It has no way out.
+IPAddressDeny=any
+IPAddressAllow=localhost
+
+[Install]
+WantedBy=multi-user.target

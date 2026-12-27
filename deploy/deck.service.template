@@ -1,0 +1,27 @@
+# Filled in by: node scripts/launcher.mjs install. A user unit (~/.config/systemd/user); run "loginctl enable-linger" once so that it
+# runs while you are logged out.
+[Unit]
+Description=deck, a browser cockpit for Claude Code
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+ExecStart="@NODE@" "@LAUNCHER@" run
+WorkingDirectory=@HOME@
+# The PATH of the shell that ran the installer. The service manager's own is minimal.
+Environment="PATH=@PATH@"
+Environment="DECK_DATA=@DATA@"
+Environment="DECK_CONFIG=@CONFIG@"
+Restart=always
+RestartSec=2
+TimeoutStopSec=20
+# Only the launcher is signalled. Shells (ptyd) and Claude's own background sessions live in this unit's control group too, and the
+# default would end them all on every stop or restart.
+KillMode=process
+# One session that runs out of memory must not take the deck and every other session with it.
+OOMPolicy=continue
+LimitNOFILE=8192
+TasksMax=infinity
+
+[Install]
+WantedBy=default.target

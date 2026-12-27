@@ -1,0 +1,21 @@
+/* a small panel at its button; a sheet on a phone */
+.pop { position: fixed; z-index: 88; width: max-content; min-width: 220px; max-width: min(360px, calc(100vw - 16px)); padding: 6px; background: var(--raise); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow-lg); font-size: 13.5px; color: var(--ink); outline: 0; animation: fade-in 0.1s; }
+.pop-back { position: fixed; inset: 0; z-index: 87; background: var(--scrim); animation: fade-in 0.12s; }
+.pop-back.clear { background: none; }
+.pop.sheet { left: 0; right: 0; bottom: var(--kb, 0px); margin: 0 auto; width: 100%; max-width: 560px; max-height: 88dvh; padding: 10px 10px max(14px, calc(var(--safe-b) + 8px)); border-width: 1px 1px 0; border-radius: 18px 18px 0 0; }
+.pop-h { display: flex; align-items: baseline; justify-content: space-between; gap: 14px; padding: 5px 10px 6px; font-size: 13px; font-weight: 600; color: var(--soft); }
+.pop-h small { font-size: 12.5px; font-weight: 400; color: var(--mute); white-space: nowrap; }
+.pop-why, .pop-bad { padding: 0 10px 8px; font-size: 13px; line-height: 1.4; color: var(--soft); max-width: 340px; overflow-wrap: anywhere; }
+.pop.sheet .pop-why, .pop.sheet .pop-bad { max-width: none; }
+.pop-bad { color: var(--bad); } /* above the rows: the panel stands on its lower edge, so they stay where they are */
+.pop hr { border: 0; border-top: 1px solid var(--hair); margin: 5px 6px; }
+.pop-r { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 34px; padding: 5px 10px; border-radius: 8px; text-align: left; min-width: 0; }
+.pop-r:hover:where([data-mouse] *):not(:disabled), .pop-r:focus-visible:where([data-kbd] *) { background: var(--press); outline: 0; }
+.pop-r > b { font-weight: 500; flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pop-r > small { flex: 1 1 auto; min-width: 0; font-size: 12.5px; line-height: 1.3; color: var(--mute); }
+.pop-r > .pop-k { flex: none; width: 16px; height: 16px; margin-left: auto; display: grid; place-items: center; color: var(--accent); }
+.pop-r > small + .pop-k { margin-left: 0; }
+.pop-r:disabled { color: var(--mute); cursor: default; }
+.pop-r:disabled .pop-k { color: var(--mute); }
+.pop-r[aria-checked='true'] > b { font-weight: 600; }
+@media (pointer: coarse) { .pop-r { min-height: 46px; } .pop.sheet { font-size: 15px; } .pop-h { padding-top: 9px; } }

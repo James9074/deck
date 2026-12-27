@@ -1,0 +1,33 @@
+{
+ "state": "blocked",
+ "detail": "waiting to push",
+ "tempo": "blocked",
+ "inFlight": {
+  "tasks": 0,
+  "queued": 0,
+  "kinds": [],
+  "drainableMonitors": 0
+ },
+ "tokens": 31000,
+ "output": null,
+ "children": null,
+ "linkScanOffset": 0,
+ "linkScanPath": "/home/ada/.claude/projects/-home-ada-harbor/c0ffee00-0000-4000-8000-00000000000c.jsonl",
+ "template": "bg",
+ "respawnFlags": [
+  "--permission-mode",
+  "auto"
+ ],
+ "intent": "fixture",
+ "name": "harbor-page",
+ "nameSource": "user",
+ "sessionId": "c0ffee00-0000-4000-8000-00000000000c",
+ "resumeSessionId": "c0ffee00-0000-4000-8000-00000000000c",
+ "daemonShort": "c0ffee00",
+ "cliVersion": "2.1.330",
+ "cwd": "/home/ada/harbor",
+ "createdAt": "2026-11-20T14:00:00.000Z",
+ "updatedAt": "2026-11-20T14:18:11.000Z",
+ "backend": "daemon",
+ "needs": "approve Bash: git push -u origin harbor-page"
+}

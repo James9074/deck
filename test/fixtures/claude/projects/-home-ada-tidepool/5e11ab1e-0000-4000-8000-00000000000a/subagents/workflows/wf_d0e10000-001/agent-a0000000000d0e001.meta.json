@@ -1,0 +1,1 @@
+{"agentType":"workflow-subagent","isBuiltIn":true,"worktreePath":"/home/ada/tidepool/.claude/worktrees/wf_d0e10000-001-1","spawnedWithWorktree":true,"description":"impl:pier","workflowPhase":"Build","spawnDepth":1,"requestShape":"foreground","requestNonInteractive":false,"model":"claude-opus-5-5","pickedEffortModel":"claude-opus-5-5","inWorkflowRun":true}

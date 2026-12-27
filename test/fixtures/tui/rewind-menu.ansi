@@ -1,0 +1,40 @@
+[?1049h[H
+[38;2;153;153;153m  ⎿  Interrupted · What should Claude do instead?
+[38;2;177;185;249m▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔
+[0m [1C[38;2;177;185;249;1mRewind
+
+[0m  Restore the code and/or conversation to the point before…
+ [1C   
+    [38;2;153;153;153m↑ 12 more
+[4C[0mAnd[1Cthen[1Csay[1Cbye.
+[4C[38;2;153;153;153mNo code changes
+[0m  
+    Reply with just: ok
+[4C[38;2;153;153;153mNo code changes
+[0m 
+[4Ctall[1Crow[1C0…
+[4C[38;2;153;153;153mNo code changes
+[0m 
+    Use the Write tool to create /Users/person/dev/cockpit-probe-file.txt containing the single word hi.
+[4C[38;2;153;153;153mNo code changes
+
+[4C[0mUse[1CAskUserQuestion[1Conce[1Cwith[1Cexactly[1Cone[1Csingle-select[1Cquestion:[1Cheader[1CColor,[1Cquestion[1C"Which[1Ccolor?",[1Copti…
+ [3C[38;2;153;153;153mNo code changes
+
+[4C[0mUse[1CAskUserQuestion[1Conce[1Cwith[1Ctwo[1Cquestions.[1CFirst:[1CmultiSelect[1Ctrue,[1Cheader[1CToppings,[1Cquestion[1C"Which[1Ctoppin…
+ [3C[38;2;153;153;153mNo code changes
+
+[2C[0m  Use Bash to run exactly: sleep 8; echo slept
+[4C[38;2;153;153;153mNo code changes
+
+[4C[0mAnd[1Cthen[1Csay[1Cbye.
+ [3C[38;2;153;153;153m⚠ No code restore
+
+[0m    Write a 900 word story about a lighthouse.
+[4C[38;2;153;153;153mNo code changes
+
+[0m  [38;2;177;185;249m❯[1C[3m(current)
+
+
+
+[0m  [38;2;153;153;153;3mEnter to continue · Esc to cancel[4A[33D[0m[?2004h[?1004h[?1003h

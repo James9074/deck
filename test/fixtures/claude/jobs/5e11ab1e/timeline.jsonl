@@ -1,0 +1,5 @@
+{"at":"2026-11-20T14:00:06.000Z","state":"working","detail":"reading the chart code","text":""}
+{"at":"2026-11-20T14:01:40.000Z","state":"done","detail":"high water line fixed; 14 tests pass","text":"The line was drawn without the offset."}
+{"at":"2026-11-20T14:05:00.000Z","state":"blocked","detail":"asking which unit to use","text":""}
+{"at":"2026-11-20T14:09:00.000Z","state":"working","detail":"building map layers","text":""}
+{"at":"2026-11-20T14:18:11.000Z","state":"working","detail":"building the print version; coast survey running","text":""}

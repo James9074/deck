@@ -1,0 +1,7 @@
+{"type":"launched"}
+{"type":"started","key":"v2:6d61703a6e6f7274680000000000000000000000000000000000000000000000","agentId":"a0000000000011fe1","label":"map:north","phase":"Survey"}
+{"type":"started","key":"v2:6d61703a736f7574680000000000000000000000000000000000000000000000","agentId":"a0000000000011fe2","label":"map:south","phase":"Survey"}
+{"type":"result","key":"v2:6d61703a6e6f7274680000000000000000000000000000000000000000000000","agentId":"a0000000000011fe1","result":{"miles":41},"remoteControlDeviceReport":false,"toolsUsed":["Bash","Read"],"sessionId":"5e11ab1e-0000-4000-8000-00000000000a"}
+{"type":"started","key":"v2:6d61703a736f7574680000000000000000000000000000000000000000000000","agentId":"a0000000000011fe3","label":"map:south","phase":"Survey"}
+{"type":"started","key":"v2:647261773a636861727400000000000000000000000000000000000000000000","agentId":"a0000000000011fe4","label":"draw:chart","phase":"Draw"}
+{"type":"started","key":"v2:647261773a6c6567656e64000000000000000000000000000000000000000000","agentId":"a0000000000011fe5","label":"draw:legend","phase":"Draw"}

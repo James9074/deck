@@ -1,0 +1,48 @@
+/* A hub's own dialogs: adding a server, and removing one. */
+.modal.dlg.add { width: min(900px, 94vw); }
+.modal.dlg.add > .mb { gap: 18px; padding: 6px 20px 20px; }
+.add-c { display: grid; justify-items: center; gap: 8px; padding: 20px 16px 16px; border-radius: 14px; background: var(--tint); min-width: 0; }
+.add-n { min-height: 62px; font: 600 48px/62px var(--mono); font-variant-ligatures: none; letter-spacing: 0.06em; text-indent: 0.06em; white-space: nowrap; user-select: all; -webkit-user-select: all; }
+.add-n i { display: block; width: 340px; max-width: 100%; height: 46px; margin: 8px 0; border-radius: 9px; background: var(--press); }
+.add-c.over { background: var(--code); }
+.add-c.over .add-n { color: var(--mute); text-decoration: line-through; text-decoration-thickness: 2px; }
+.add-t { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 16px; color: var(--soft); text-align: center; }
+.add-t b { font-weight: 600; color: var(--ink); }
+.add-t b.soon { color: var(--need); }
+.add-w { display: grid; gap: 4px; min-width: 0; }
+.add-w h3 { font-size: 14.5px; font-weight: 600; }
+.add-w .fine { text-wrap: pretty; }
+.add-cmd { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; margin-top: 4px; border-radius: 10px; background: var(--code); padding: 4px; }
+.add-cmd pre { padding: 8px 10px; font: 13px/1.55 var(--mono); font-variant-ligatures: none; white-space: normal; min-height: 36px; }
+.add-cmd pre div { padding-left: 1.6em; text-indent: -1.6em; } /* a line that wraps reads as one */
+.add-cmd pre span { display: inline-block; max-width: 100%; text-indent: 0; overflow-wrap: anywhere; }
+.add-cmd.off pre { color: var(--mute); }
+.add-cmd .btn { min-width: 96px; }
+.add-f { flex: none; display: flex; align-items: center; gap: 10px; padding: 12px 20px calc(12px + var(--safe-b)); border-top: 1px solid var(--hair); color: var(--soft); }
+
+/* it is here */
+.modal.dlg.add > .add-y { justify-items: center; align-content: center; gap: 18px; min-height: 320px; padding: 28px 20px 40px; text-align: center; }
+.add-y h3 { font-size: 20px; font-weight: 600; overflow-wrap: anywhere; }
+.add-y .lead { max-width: 400px; padding-top: 4px; text-wrap: pretty; }
+.add-y .set-btns { justify-content: center; }
+.add-ok { width: 68px; height: 68px; border-radius: 50%; display: grid; place-items: center; background: var(--code); }
+.add-ok .si { width: 24px; height: 24px; }
+.add-ok.on { background: var(--tint); color: var(--ok); animation: add-in 0.3s; }
+@keyframes add-in { from { opacity: 0; transform: scale(0.8); } }
+
+.rem-n { font-size: 15px; font-weight: 600; overflow-wrap: anywhere; }
+.rem ul { display: grid; gap: 6px; padding-left: 18px; }
+.rem .fine code { font-size: 12px; overflow-wrap: anywhere; }
+
+@media (max-width: 719px) {
+  .modal.dlg.add { width: 100%; }
+  .modal.dlg.add > .mb { padding: 6px 16px 18px; }
+  .add-n { font-size: 36px; letter-spacing: 0.03em; text-indent: 0.03em; }
+  .add-cmd pre { font-size: 12px; }
+  .add-cmd { grid-template-columns: minmax(0, 1fr); }
+  .add-cmd .btn { width: 100%; }
+  .add-f { padding: 12px 16px calc(12px + var(--safe-b)); }
+  .modal.dlg.add > .add-y { flex: 1; }
+  .modal.dlg.rem { inset: auto 0 0; }
+}
+@media (max-width: 359px) { .add-n { font-size: 29px; } }

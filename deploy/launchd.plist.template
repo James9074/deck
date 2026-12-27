@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Filled in by: node scripts/launcher.mjs install. A LaunchAgent, not a daemon: claude keeps its sign-in in the login keychain. -->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>deck</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>@NODE@</string>
+    <string>@LAUNCHER@</string>
+    <string>run</string>
+  </array>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <!-- The PATH of the shell that ran the installer. launchd's own is /usr/bin:/bin:/usr/sbin:/sbin. -->
+    <key>PATH</key>
+    <string>@PATH@</string>
+    <key>DECK_DATA</key>
+    <string>@DATA@</string>
+    <key>DECK_CONFIG</key>
+    <string>@CONFIG@</string>
+  </dict>
+  <key>WorkingDirectory</key>
+  <string>@HOME@</string>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <true/>
+  <key>ThrottleInterval</key>
+  <integer>5</integer>
+  <!-- ptyd and Claude's own background sessions outlive the launcher. -->
+  <key>AbandonProcessGroup</key>
+  <true/>
+  <key>ExitTimeOut</key>
+  <integer>20</integer>
+  <!-- Without this macOS treats it as background work and slows its disk and CPU down. -->
+  <key>ProcessType</key>
+  <string>Interactive</string>
+  <key>SoftResourceLimits</key>
+  <dict>
+    <key>NumberOfFiles</key>
+    <integer>8192</integer>
+  </dict>
+  <key>StandardOutPath</key>
+  <string>@LOG@</string>
+  <key>StandardErrorPath</key>
+  <string>@LOG@</string>
+</dict>
+</plist>

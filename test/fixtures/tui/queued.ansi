@@ -1,0 +1,39 @@
+[?1049h[H[38;2;153;153;153m  ⎿  Interrupted · What should Claude do instead?
+
+[48;2;55;55;55m❯ [38;2;255;255;255mUse the Write tool to create /Users/person/dev/cockpit-probe-file.txt containing the single word hi.[39m                   [0m
+
+[38;2;255;107;128m⏺[0m [1mWrite[0m(cockpit-probe-file.txt)
+[38;2;153;153;153m  ⎿  Rejected write to [1mcockpit-probe-file.txt
+[0m     [2m 1 hi
+
+[38;2;153;153;153;48;2;55;55;55;22m❯ [38;2;255;255;255mUse AskUserQuestion once with exactly one single-select question: header Color, question "Which color?", options Red [39m 
+  [38;2;255;255;255mand Blue.[39m                                                                                                             
+[0m     
+[38;2;153;153;153m⏺[0m Declined[1Cto[1Canswer[1CClaude's[1Cquestions:
+[38;2;153;153;153m  ⎿  · Which color? (Red / Blue)
+
+[48;2;55;55;55m❯ [38;2;255;255;255mUse AskUserQuestion once with two questions. First: multiSelect true, header Toppings, question "Which toppings?", [39m   
+  [38;2;255;255;255moptions Olives, Basil, Corn. Second: single select, header Size, question "Which size?", options Small, Large.[39m        
+[0m
+[38;2;153;153;153m⏺[1C[0mDeclined[1Cto[1Canswer[1CClaude's[1Cquestions:
+[38;2;153;153;153m  ⎿  · Which toppings? (Olives / Basil / Corn)
+[0m     [38;2;153;153;153m· Which size? (Small / Large)
+
+[48;2;55;55;55m❯ [38;2;255;255;255mUse Bash to run exactly: sleep 8; echo slept[39m                                                                          
+[0m
+  [38;2;153;153;153mRan [1m1[22m shell command 
+
+[48;2;55;55;55m❯ [38;2;255;255;255mAnd then say bye.[39m                                                                                                     
+[0m
+[38;2;255;255;255m⏺[1C[0mThe sleep finished and[1Cprinted[1C[38;2;177;185;249mslept[0m.
+
+  Bye!
+
+[38;2;215;119;87m·[1C[38;2;225;139;107mPrestidigitating…[38;2;215;119;87m [38;2;153;153;153m(9s · ↓[1C99 tokens)
+
+[38;2;136;136;136m─────────────────────────────────────────────────────────────────────────────────────────────────────── cockpit-probe2 ─
+[38;2;153;153;153m❯ 
+[38;2;136;136;136m────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+[39;2m  custom status line | Haiku 5.5 |
+
+[0m  [38;2;153;153;153m⏸ manual mode on · esc to interrupt[4A[35D[0m[?2004h[?1004h[?1003h

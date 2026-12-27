@@ -1,0 +1,10 @@
+{
+ "id": "2",
+ "subject": "Place the stations",
+ "description": "Pier and buoy",
+ "status": "pending",
+ "blocks": [],
+ "blockedBy": [
+  "1"
+ ]
+}

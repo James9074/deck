@@ -1,0 +1,4 @@
+# Only needed when the hub is on another machine: the deck speaks to the service over wss.
+ears.example.com {
+	reverse_proxy 127.0.0.1:8787
+}

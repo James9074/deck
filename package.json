@@ -1,0 +1,48 @@
+{
+  "name": "deck",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "One web page for all your Claude Code sessions, on all your computers",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev:server": "tsx watch server/main.ts",
+    "dev:client": "vite",
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/launcher.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "postinstall": "node scripts/postinstall.mjs"
+  },
+  "dependencies": {
+    "@xterm/addon-fit": "^0.10.0",
+    "@xterm/addon-serialize": "^0.13.0",
+    "@xterm/headless": "^5.5.0",
+    "@xterm/xterm": "^5.5.0",
+    "dompurify": "^3.5.0",
+    "highlight.js": "^11.12.0",
+    "markdown-it": "^15.0.3",
+    "node-pty": "^1.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "^0.35.5",
+    "ws": "^8.23.0",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/markdown-it": "^14.2.0",
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@types/ws": "^8.18.2",
+    "@vitejs/plugin-react": "^6.3.0",
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.65.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8",
+    "vitest": "^5.1.2"
+  }
+}

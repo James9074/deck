@@ -1,0 +1,59 @@
+{
+ "version": 2,
+ "fetchedAt": 1795183691800,
+ "staleAt": 1795187291800,
+ "catalog": {
+  "surface": "cc",
+  "config": {
+   "id": "cc",
+   "models": [
+    {
+     "id": "claude-opus-5-5",
+     "name": "Opus 5.5",
+     "short_name": "Opus",
+     "section": "main"
+    },
+    {
+     "id": "claude-sonnet-5-5",
+     "name": "Sonnet 5.5",
+     "short_name": "Sonnet",
+     "section": "main"
+    },
+    {
+     "id": "claude-fable-5-2",
+     "name": "Fable 5.2",
+     "short_name": "Fable",
+     "section": "main"
+    },
+    {
+     "id": "claude-haiku-5-5",
+     "name": "Haiku 5.5",
+     "short_name": "Haiku",
+     "section": "main"
+    },
+    {
+     "id": "claude-opus-5",
+     "name": "Opus 5",
+     "short_name": "Opus",
+     "section": "overflow"
+    },
+    {
+     "id": "claude-haiku-4-5-20251001",
+     "name": "Haiku 4.5",
+     "short_name": "Haiku",
+     "section": "overflow"
+    },
+    {
+     "id": "claude-madeup-1",
+     "name": "Madeup",
+     "short_name": "Madeup",
+     "section": "main"
+    }
+   ]
+  },
+  "state": {
+   "id": "cc",
+   "model": "claude-opus-5-5"
+  }
+ }
+}

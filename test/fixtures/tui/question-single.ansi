@@ -1,0 +1,38 @@
+[?1049h[H[38;2;153;153;153;48;2;55;55;55m❯ [38;2;255;255;255mtall row 0[39m                                                                                                            
+  [38;2;255;255;255mtall row 1[39m                                                                                                            
+  [38;2;255;255;255mtall row 2[39m                                                                                                            
+  [38;2;255;255;255mtall row 3[39m                                                                                                            
+  [38;2;255;255;255mtall row 4[39m                                                                                                            
+  [38;2;255;255;255mtall row 5[39m                                                                                                            
+  [38;2;255;255;255mtall row 6[39m                                                                                                            
+  [38;2;255;255;255mtall row 7[39m                                                                                                            
+  [38;2;255;255;255mtall row 8[39m                                                                                                            
+  [38;2;255;255;255mUse the Bash tool to run exactly: touch /Users/person/dev/cockpit-probe-x[39m                                              [0m
+
+  [38;2;153;153;153mDid not run [1m1[22m call 
+  ⎿  $ touch /Users/person/dev/cockpit-probe-x
+  ⎿  Interrupted · What should Claude do instead?
+
+[48;2;55;55;55m❯ [38;2;255;255;255mUse the Write tool to create /Users/person/dev/cockpit-probe-file.txt containing the single word hi.[39m                   [0m
+
+[38;2;255;107;128m⏺[0m [1mWrite[0m(cockpit-probe-file.txt)
+[38;2;153;153;153m  ⎿  Rejected write to [1mcockpit-probe-file.txt
+[0m     [2m 1 hi
+
+[38;2;153;153;153;48;2;55;55;55;22m❯ [38;2;255;255;255mUse AskUserQuestion once with exactly one single-select question: header Color, question "Which color?", options Red [39m 
+  [38;2;255;255;255mand Blue.[39m                                                                                                             
+[38;2;153;153;153;49m────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+[38;2;0;0;0;48;2;177;185;249m ☐ Color [0m
+     
+[38;2;255;255;255;1mWhich color?
+
+[38;2;177;185;249;22m❯[0m [38;2;153;153;153m1.[0m [38;2;177;185;249mRed
+[0m     [38;2;153;153;153mChoose red
+[0m [1C[38;2;153;153;153m2.[0m Blue
+[5C[38;2;153;153;153mChoose blue
+[0m  [38;2;153;153;153m3. Type something.
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+[0m  4. Chat about this
+
+[38;2;153;153;153mEnter to select · ↑/↓ to navigate · Esc to cancel
+[38;2;136;136;136m─────────────────────────────────────────────────────────────────────────────────────────────────────── cockpit-probe2 ─[9A[120D[0m[?2004h[?1004h[?1003h

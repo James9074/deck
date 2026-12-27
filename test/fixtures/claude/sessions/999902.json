@@ -1,0 +1,19 @@
+{
+ "pid": 999902,
+ "sessionId": "c0ffee00-0000-4000-8000-00000000000c",
+ "cwd": "/home/ada/harbor",
+ "startedAt": 1795182491800,
+ "procStart": "Fri Nov 20 14:00:00 2026",
+ "version": "2.1.330",
+ "peerProtocol": 1,
+ "kind": "bg",
+ "entrypoint": "cli",
+ "name": "harbor-page",
+ "nameSource": "user",
+ "nameSince": 1795182491800,
+ "status": "waiting",
+ "updatedAt": 1795184291800,
+ "statusUpdatedAt": 1795184291800,
+ "jobId": "c0ffee00",
+ "waitingFor": "permission prompt"
+}

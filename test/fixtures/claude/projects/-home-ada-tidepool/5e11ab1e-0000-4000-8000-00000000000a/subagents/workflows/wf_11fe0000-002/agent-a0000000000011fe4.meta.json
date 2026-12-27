@@ -1,0 +1,1 @@
+{"agentType":"workflow-subagent","isBuiltIn":true,"description":"draw:chart","workflowPhase":"Draw","spawnDepth":1,"requestShape":"foreground","requestNonInteractive":false,"model":"claude-madeup-1","pickedEffortModel":"claude-madeup-1","inWorkflowRun":true}
