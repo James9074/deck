@@ -21,12 +21,6 @@ You can:
 
 Installed on one computer, Deck shows that computer. To get all of them on one page, and on your phone, you [add a hub](#add-a-hub).
 
-<p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/phone-list-dark.webp"><img src="docs/img/phone-list-light.webp" width="32%" alt="The list of sessions on a phone"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/phone-ask-dark.webp"><img src="docs/img/phone-ask-light.webp" width="32%" alt="A permission prompt on a phone, with buttons for each answer"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/phone-pictures-dark.webp"><img src="docs/img/phone-pictures-light.webp" width="32%" alt="The pictures a session made"></picture>
-</p>
-
 ## Three things to know first
 
 **Anyone who gets into your Deck has a shell on your computers.** That is the point of it, so treat the token like an SSH key. Out of the box Deck only listens on the computer it runs on. If you put a hub on the internet, use HTTPS, or better, keep it on a VPN.
