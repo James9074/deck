@@ -88,4 +88,4 @@ Open http://127.0.0.1:7434 and sign in with the token `fake`. [docs/architecture
 
 ---
 
-Deck is a personal project, not an Anthropic product. The fonts and icons it ships have their own licences, listed in [THIRD_PARTY.md](THIRD_PARTY.md).
+Deck is a personal project, not an Anthropic product. It is free to use, change and share under the [MIT license](LICENSE). The fonts and icons it ships have their own licenses, listed in [THIRD_PARTY.md](THIRD_PARTY.md).

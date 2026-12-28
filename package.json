@@ -2,6 +2,7 @@
   "name": "deck",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "description": "One web page for all your Claude Code sessions, on all your computers",
   "engines": {
