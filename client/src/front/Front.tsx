@@ -44,8 +44,6 @@ export function Front() {
 
 /* ------------------------------------------------------------------ the field */
 
-const Logo = () => <svg className="fr-logo" viewBox="3 5 26 22" aria-hidden="true"><rect x="3" y="5" width="17" height="22" rx="4" className="a" /><rect x="12" y="5" width="17" height="22" rx="4" /><path d="M17 12h8M17 16h8M17 20h5" /></svg>;
-
 function useNow(): number {
   const [now, set] = useState(() => Date.now());
   useEffect(() => { const t = setInterval(() => { if (document.visibilityState === 'visible') set(Date.now()); }, 30_000); return () => clearInterval(t); }, []);
@@ -58,7 +56,7 @@ function Home({ phone }: { phone: boolean }) {
   const any = useMemo(() => hosts.some(h => h.sessions.some(x => x.quick && x.archivedAt === undefined)), [hosts]);
   return (
     <div className="fr-scroll scroll">
-      {phone && !typing && <Logo />}
+      {phone && !typing && <div className="fr-logo" aria-hidden="true" />}
       <Field phone={phone} typing={typing} />
       {!typing && (
         <>

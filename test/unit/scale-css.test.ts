@@ -118,7 +118,7 @@ describe('through vite', () => {
       const out = await build({
         configFile: CONFIG, root: join(ROOT, 'client'), logLevel: 'silent', publicDir: false,
         plugins: [{ name: 'all-css', resolveId: id => (id === all ? `\0${all}` : null), load: id => (id === `\0${all}` ? files.map(f => `import ${JSON.stringify(join(DIR, f))};`).join('\n') : null) }],
-        build: { write: false, cssMinify, sourcemap: false, cssCodeSplit: false, rollupOptions: { input: all, external: [/^\/fonts\//] } },
+        build: { write: false, cssMinify, sourcemap: false, cssCodeSplit: false, rollupOptions: { input: all, external: [/^\/(fonts|icons)\//] } },
       });
       const chunks = (Array.isArray(out) ? out : [out]).flatMap(o => ('output' in o ? o.output : []));
       const css = chunks.filter(o => o.type === 'asset' && o.fileName.endsWith('.css')).map(o => String((o as { source: string | Uint8Array }).source)).join('\n');

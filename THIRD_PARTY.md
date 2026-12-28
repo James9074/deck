@@ -31,6 +31,10 @@ In `client/public/fonts`. All under the SIL Open Font License 1.1; the notices a
 
 The logos among them belong to their owners.
 
+## The deck chair
+
+The deck chair in the icon is cut No. 1909 in the [Specimen book of electrotypes](https://archive.org/details/specimenbookofel00paci/page/n266/mode/1up) of the Pacific Press, Oakland, 1885, from the Library of Congress. It is old enough to be in the public domain. The colors are new.
+
 ## Code
 
 Nothing is copied in. The npm packages Deck uses are listed in `package.json`, each with its own licence.

@@ -113,8 +113,9 @@
   #app.front:has(> #front:is(.typing, [data-at='ask'])) > #top { display: none; }
   .fr-scroll { top: var(--safe-t); }
   #front[data-at='home'] .fr-scroll::before { flex: 0 0 clamp(40px, 13%, 104px); }
-  .fr-logo { display: block; width: 62px; height: 52px; margin-bottom: 28px; fill: var(--accent); } .fr-logo .a { opacity: 0.45; } .fr-logo path { stroke: var(--panel); stroke-width: 2; stroke-linecap: round; fill: none; }
-  .fr-scroll > .fr-logo { width: 62px; }
+  .fr-logo { display: block; position: relative; flex: none; margin-bottom: 20px; } .fr-scroll > .fr-logo { width: 84px; height: 80px; }
+  /* the deck chair of the icon: its cloth, and over it the wood, which takes the color of the text */
+  .fr-logo::before, .fr-logo::after { content: ''; position: absolute; inset: -2px 0; } .fr-logo::before { background: #d6432a; mask: url('/icons/logo-cloth.png') center / contain no-repeat; } .fr-logo::after { background: var(--ink); mask: url('/icons/logo-wood.png') center / contain no-repeat; }
   .front .cbox.fr-box, .fr-q { border-radius: 28px; padding: 6px 7px 6px 16px; }
   .front .fr-box .cf { margin: 7px 6px 7px 0; }
   .fr-box .send, .fr-q .send { border-radius: 50%; }

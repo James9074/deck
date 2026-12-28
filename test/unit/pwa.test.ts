@@ -31,6 +31,9 @@ describe('the manifest', () => {
     for (const i of all) { const x = await sharp(file(`public${i.src}`)).metadata(); expect(`${i.src} ${x.width}x${x.height}`).toBe(`${i.src} ${i.sizes}`); }
     expect(new Set(m.icons.map((i: { purpose: string }) => i.purpose))).toEqual(new Set(['any', 'maskable', 'monochrome']));
     const html = readFileSync(file('index.html'), 'utf8');
+    for (const n of [16, 32, 48]) { expect(html).toContain(`sizes="${n}x${n}" href="/icons/tab-${n}.png"`); expect((await sharp(file(`public/icons/tab-${n}.png`)).metadata()).width).toBe(n); }
+    const css = readFileSync(file('src/styles/front.css'), 'utf8'), used = [...css.matchAll(/url\('(\/icons\/[^']+)'\)/g)].map(x => x[1]);
+    expect(used).toHaveLength(2); for (const u of used) expect((await sharp(file(`public${u}`)).metadata()).width).toBe(256);
     expect(html).toContain('href="/manifest.webmanifest"'); expect(html).toContain('href="/icons/apple-touch.png"'); expect((await sharp(file('public/icons/apple-touch.png')).metadata()).width).toBe(180);
   });
   it('its shortcuts and its share target lead to what they say', () => {
@@ -53,7 +56,7 @@ describe('the icons', () => {
   it('lose nothing to a mask, and the plain shape is only that', async () => {
     const { data, info } = await pixels(file('public/icons/maskable-192.png')), at = (x: number, y: number) => [...data.subarray((y * info.width + x) * 4, (y * info.width + x) * 4 + 4)];
     const paper = at(0, 0);
-    expect(paper).toEqual([0xe8, 0xee, 0xec, 255]);
+    expect(paper).toEqual([0xf1, 0xe6, 0xcf, 255]);
     for (let y = 0; y < 192; y += 2) for (let x = 0; x < 192; x += 2) if (Math.hypot(x - 95.5, y - 95.5) > 192 * 0.4) expect(at(x, y)).toEqual(paper);
     const m = await pixels(file('public/icons/mono-192.png'));
     for (let i = 0; i < m.data.length; i += 4) if (m.data[i + 3]! > 8) expect(Math.min(m.data[i]!, m.data[i + 1]!, m.data[i + 2]!)).toBeGreaterThan(240);
@@ -95,7 +98,7 @@ const opens = async (path: string, mode = 'navigate', preload?: Res): Promise<Re
 
 describe('the worker', () => {
   it('lets everything but the opening of a page go by', async () => {
-    for (const p of ['/api/me', '/api/login/gitea', '/ws/h/mac', '/uplink', '/healthz', '/assets/index-1.js', '/favicon.svg', '/manifest.webmanifest', '/sw.js']) expect([p, await opens(p)]).toEqual([p, null]);
+    for (const p of ['/api/me', '/api/login/gitea', '/ws/h/mac', '/uplink', '/healthz', '/assets/index-1.js', '/icons/tab-32.png', '/manifest.webmanifest', '/sw.js']) expect([p, await opens(p)]).toEqual([p, null]);
     for (const mode of ['cors', 'no-cors', 'same-origin', 'websocket']) expect(await opens('/', mode)).toBeNull();
     expect(asked).toEqual([]);
   });

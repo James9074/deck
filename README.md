@@ -1,3 +1,5 @@
+<img src="client/public/icons/any-192.png" width="96" alt="A red deck chair">
+
 # Deck
 
 One web page for all your Claude Code sessions, on all your computers.
